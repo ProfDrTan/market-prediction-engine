@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T17:49:46.709398Z",
+  "generated": "2026-11-30T18:52:53.380637Z",
   "predictions": [
     "prediction_2026-07-09_GSPC.json",
     "prediction_2026-07-09_IWM.json",
@@ -130,7 +130,8 @@
     "pipeline_20261102_151816.txt",
     "pipeline_20261109_154604.txt",
     "pipeline_20261116_152147.txt",
-    "pipeline_20261123_174716.txt"
+    "pipeline_20261123_174716.txt",
+    "pipeline_20261130_185024.txt"
   ],
   "tickers": [
     "GSPC",
