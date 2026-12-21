@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T01:11:02.283446Z",
+  "generated": "2026-12-21T14:46:04.727144Z",
   "predictions": [
     "prediction_2026-07-09_GSPC.json",
     "prediction_2026-07-09_IWM.json",
@@ -50,7 +50,8 @@
     "prediction_2026-10-19_NDX.json",
     "prediction_2026-10-26_GSPC.json",
     "prediction_2026-10-26_NDX.json",
-    "prediction_2026-11-16_IWM.json"
+    "prediction_2026-11-16_IWM.json",
+    "prediction_2026-12-21_NDX.json"
   ],
   "calibration": [
     "calibration_2026-07-09_GSPC.json",
@@ -133,7 +134,8 @@
     "pipeline_20261123_174716.txt",
     "pipeline_20261130_185024.txt",
     "pipeline_20261207_185424.txt",
-    "pipeline_20261215_010832.txt"
+    "pipeline_20261215_010832.txt",
+    "pipeline_20261221_144342.txt"
   ],
   "tickers": [
     "GSPC",

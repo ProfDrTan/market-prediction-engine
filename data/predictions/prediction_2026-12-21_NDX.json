@@ -1,0 +1,47 @@
+{
+  "ticker": "^NDX",
+  "prediction_date": "2026-12-21",
+  "technical": {
+    "ticker": "^NDX",
+    "trend": "sideways",
+    "rsi": 52.8,
+    "pct_from_50dma": 0.16,
+    "pct_from_200dma": -1.43,
+    "momentum_20d": 11.28,
+    "notes": "RSI 52.8 (neutral)"
+  },
+  "macro": {
+    "regime": "risk-off",
+    "dxy_change_1w": 0.21,
+    "yield_10y_change_1w": 3.4,
+    "oil_change_1w": 5.31,
+    "gold_change_1w": -1.36,
+    "vix_level": 17.33,
+    "notes": "DXY +0.21%, 10Y yield +3.40%, Oil +5.31%, Gold -1.36%, VIX 17.33. Most recent Fed event (2026-07-29) is outside the 10-day lookback window."
+  },
+  "almanac": {
+    "month": 12,
+    "seasonal_bias": "bullish",
+    "avg_return_this_month": 0.0058,
+    "win_rate_this_month": 0.6,
+    "years_of_history": 20,
+    "notes": "20 years of history for month 12; avg 0.58%, win rate 60%"
+  },
+  "model_calls": [
+    {
+      "model_name": "Gemma",
+      "direction": "flat",
+      "range_low": -1.2,
+      "range_high": 1.1,
+      "confidence": "medium",
+      "reasoning": "Bullish seasonal bias and positive momentum are offset by a risk-off macro environment and sideways technical trend."
+    }
+  ],
+  "weighted_direction": "flat",
+  "weighted_range_low": -1.2,
+  "weighted_range_high": 1.1,
+  "weighted_confidence": "medium",
+  "weights_used": {
+    "Gemma": 1.0
+  }
+}
